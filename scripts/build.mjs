@@ -14,15 +14,6 @@ for (const file of files) {
   if (!source.startsWith(root + path.sep)) throw new Error(`Invalid path: ${file}`);
   const output = path.join(root, 'dist', file);
   await mkdir(path.dirname(output), { recursive: true });
-  try {
-    await copyFile(source, output);
-  } catch (error) {
-    // These two recordings were already absent from the supplied portfolio.
-    if (error.code === 'ENOENT' && ['songs/Hit the road.mp3', 'songs/Hero.mp3'].includes(file)) {
-      console.warn(`Missing recording: ${file}`);
-      continue;
-    }
-    throw error;
-  }
+  await copyFile(source, output);
 }
 console.log('Portfolio ready in dist/');

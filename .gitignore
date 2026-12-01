@@ -8,9 +8,7 @@ dist/
 .env.*
 
 # Original media stay on this computer; the site uses compressed copies.
-/songs/*
-!/songs/Hit the road.mp3
-!/songs/Hero.mp3
+/songs/
 /images videos/1116(1).mp4
 /images videos/Le Destin du troubadour by Stanley..mp4
 

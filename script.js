@@ -1,22 +1,3 @@
-// ====== SIMPLE LANGUAGE SWITCH BUTTON ======
-document.addEventListener("DOMContentLoaded", () => {
-  const langBtn = document.getElementById("switch-lang");
-
-  if (!langBtn) return;
-
-  langBtn.addEventListener("click", () => {
-    // Detect current page
-    const isFrench = window.location.pathname.includes("index-fr.html");
-
-    // Simple switch
-    if (isFrench) {
-      window.location.href = "index.html";
-    } else {
-      window.location.href = "index-fr.html";
-    }
-  });
-});
-
 // ====== SMOOTH SCROLL ON ANCHORS ======
 document.querySelectorAll('a[href^="#"]').forEach((link) => {
   link.addEventListener("click", (e) => {
@@ -112,16 +93,15 @@ if (audioPlayer && tracklist) {
       currentTrackTitle.textContent = title;
     }
     if (currentTrackAlbum && album) {
-      currentTrackAlbum.textContent = "Album: " + album;
+      currentTrackAlbum.textContent = "Album : " + album;
     }
   });
 }
 
 // ====== DYNAMIC YEAR IN FOOTER ======
-const yearSpan = document.getElementById("year");
-if (yearSpan) {
-  yearSpan.textContent = new Date().getFullYear();
-}
+document.querySelectorAll(".year").forEach((span) => {
+  span.textContent = new Date().getFullYear();
+});
 
 // ====== CONTACT FORM (DEMO) ======
 const contactForm = document.querySelector(".contact-form");
@@ -129,7 +109,7 @@ if (contactForm) {
   contactForm.addEventListener("submit", (e) => {
     e.preventDefault();
     alert(
-      "This form is a demo. Connect it to your back-end or an email service."
+      "Le formulaire n’est pas encore actif. Merci d’écrire à stanley01@hotmail.com ou d’appeler le +33 6 38 76 00 05."
     );
   });
 }

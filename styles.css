@@ -25,7 +25,8 @@ a {
   text-decoration: none;
 }
 
-ul {
+ul,
+ol {
   list-style: none;
 }
 
@@ -585,10 +586,91 @@ audio {
   border-left: 3px solid var(--accent);
 }
 
-/* ✅ NEW: 2-column separator (Blues / Soul) */
+/* Titres sans enregistrement : pastille « Titre à venir » */
+.track--upcoming {
+  cursor: default;
+}
+
+.track--upcoming:hover {
+  background: none;
+  transform: none;
+}
+
+.track--upcoming .track-info h4 {
+  color: #d1d5db;
+}
+
+.track-badge {
+  font-size: 0.68rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  color: var(--accent-gold);
+  background: var(--accent-soft);
+  border: 1px solid rgba(251, 191, 36, 0.35);
+}
+
+.tracklist-more {
+  padding: 0.4rem 0.2rem 0;
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-size: 1.15rem;
+  color: var(--accent-gold);
+}
+
+/* Bandeau : répertoire du concert */
+.concert-banner {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding: 0.95rem 1.4rem;
+  border-radius: var(--radius-lg);
+  background: repeating-linear-gradient(
+      -45deg,
+      rgba(255, 255, 255, 0.08) 0 12px,
+      transparent 12px 24px
+    ),
+    linear-gradient(90deg, var(--accent), var(--accent-gold));
+  color: #111827;
+  box-shadow: 0 18px 40px rgba(249, 115, 22, 0.25);
+}
+
+.concert-banner i {
+  font-size: 1.7rem;
+  flex-shrink: 0;
+}
+
+.concert-banner p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.9rem;
+}
+
+.concert-banner-label {
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  background: #111827;
+  color: var(--accent-gold);
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+}
+
+.concert-banner-text {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* Liste unique du répertoire */
 .tracklists {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: 1.2rem;
   align-items: start;
 }
@@ -927,10 +1009,13 @@ textarea:focus {
   .main-nav {
     display: none; /* version desktop uniquement – tu peux ajouter un burger si besoin */
   }
+}
 
-  /* ✅ NEW: tracklists 2 columns -> 1 column on small screens */
-  .tracklists {
-    grid-template-columns: minmax(0, 1fr);
+/* Le lecteur reste visible pendant qu'on parcourt le répertoire */
+@media (min-width: 961px) {
+  .player-panel {
+    position: sticky;
+    top: 6rem;
   }
 }
 
