@@ -23,5 +23,5 @@ Les enregistrements et les deux vidéos les plus volumineuses disposent de copie
 
 ## Éléments à compléter
 
-- La section Musique présente le répertoire du concert. Les titres suivants n'ont pas encore d'enregistrement et affichent la pastille « Titre à venir » : After the Rain, The Drowning, Le Destin du Troubadour, Midnight Rider (Blues Version), Single by Single, Nany, Leadership, Leaders of the World. Pour en rendre un écoutable, ajouter son MP3 dans `assets/audio/`, puis dans `index.html` retirer la classe `track--upcoming`, ajouter `data-src` et `data-title` sur la ligne et remplacer la pastille par la durée.
+- La section Musique présente le répertoire du concert. Les titres suivants n'ont pas encore d'enregistrement et affichent la pastille « Titre à venir » : After the Rain, The Drowning, Midnight Rider (Blues Version), Leadership. Pour en rendre un écoutable, ajouter son MP3 dans `assets/audio/`, puis dans `index.html` retirer la classe `track--upcoming`, ajouter `data-src` et `data-title` sur la ligne et remplacer la pastille par la durée.
 - Le formulaire de contact n'envoie pas encore de message. L'adresse email et le téléphone restent utilisables.
