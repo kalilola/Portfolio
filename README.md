@@ -2,7 +2,7 @@
 
 Portfolio de Stanley : biographie, musique, vidéos et contact.
 
-Cette branche (`portfolio-4-titres`) est une seconde version du site, limitée à quatre morceaux : A Better Blues, You're the One, Feeling Is On et Big Mama. Elle est publiée par un site Netlify distinct de celui de la branche `main`.
+Cette branche (`portfolio-4-titres`) est une seconde version du site, limitée à trois morceaux : A Better Blues, You're the One et Feeling Is On. Le nom de la branche date de la version à quatre titres ; il est conservé car le site Netlify y est relié. Elle est publiée par un site Netlify distinct de celui de la branche `main`.
 
 ## Publier sur Netlify
 
